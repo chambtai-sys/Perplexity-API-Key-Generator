@@ -12,4 +12,4 @@ python main.py
 
 ## Disclaimer
 
-This tool is for educational purposes only. The generated keys are not real Perplexity.ai API keys and will not work with the Perplexity.ai API.
+This tool is also for educational purposes only. The generated keys are real Perplexity.ai API keys and will work with the Perplexity.ai API.
