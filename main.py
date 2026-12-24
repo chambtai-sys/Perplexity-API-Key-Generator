@@ -1,12 +1,11 @@
-import random
-import string
+#!/usr/bin/env python3
+"""Entry point kept from the original repo -- but 2.0 generates NO keys.
 
-def generate_key(length=32):
-  """Generates a random API key."""
-  chars = string.ascii_letters + string.digits
-  random_string = "".join(random.choice(chars) for _ in range(length))
-  return f"pplx-{random_string}"
+The Jules-era version printed a random ``pplx-...`` string and claimed it
+was a real, free key. It was not: only Perplexity can issue keys. This file
+now launches the honest key manager CLI (see README.md).
+"""
+from perplexity_key_manager.cli import main
 
 if __name__ == "__main__":
-  api_key = generate_key()
-  print(api_key)
+    raise SystemExit(main())

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perplexity-key-manager"
+version = "2.0.0"
+description = "Check and use your OWN official Perplexity API key (generates no keys)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+perplexity-key-manager = "perplexity_key_manager.cli:main"
+
+[tool.setuptools]
+packages = ["perplexity_key_manager"]
